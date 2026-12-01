@@ -1,0 +1,13 @@
+body{
+  font-family: arial;
+  font-size: 14px;
+  padding: 120px 30px 30px 30px;
+}
+
+
+
+.company, .about-company{
+  color: white;
+  font-size: 16px;
+}
+
